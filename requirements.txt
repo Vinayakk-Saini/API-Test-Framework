@@ -1,0 +1,5 @@
+pytest
+requests
+urllib3<2
+jsonschema
+allure-pytest
